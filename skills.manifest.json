@@ -1,0 +1,17 @@
+{
+  "default": [
+    "test-driven-development",
+    "systematic-debugging",
+    "verification-before-completion",
+    "subagent-driven-development",
+    "figure-drawing",
+    "paper-reading",
+    "paper-writing",
+    "office-tools",
+    "md-format-fixer",
+    "storage-analyzer",
+    "code-security-audit",
+    "security-fix-skill",
+    "dev-workflow"
+  ]
+}

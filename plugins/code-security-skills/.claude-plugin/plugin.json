@@ -1,0 +1,13 @@
+{
+  "name": "code-security-skills",
+  "description": "Code security audit skills for Claude Code — systematic vulnerability assessment, security fix workflow, and re-audit verification",
+  "version": "1.5.1",
+  "author": {
+    "name": "Azzygoatcoder"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Azzygoatcoder/agent-useful-skills",
+  "homepage": "https://github.com/Azzygoatcoder/agent-useful-skills#readme",
+  "bugs": "https://github.com/Azzygoatcoder/agent-useful-skills/issues",
+  "keywords": ["security", "audit", "vulnerability", "code-review", "sast"]
+}
